@@ -1,0 +1,7 @@
+url: https://github.com/bslab-cn/dsh-omni-link
+name: bslab-cn/dsh-omni-link
+category: providers
+description:
+  en: 'Native OpenAI Codex & Claude Code bridge for DSH & DSH Go with native vision, raw audio (zero ASR loss), short-video frame sampling + full audio track, deterministic safety approval gates & session handoff.'
+  zh: 'DSH 与 DSH Go 原生 Codex & Claude Code 桥接插件：支持静态图、原声语音（免 ASR 损耗）与短视频（按秒抽帧＋完整音轨）混发输入，配备确定性高危红线审批、会话接管与双环余量统计。'
+icon: https://raw.githubusercontent.com/bslab-cn/dsh-omni-link/main/assets/icon.svg
